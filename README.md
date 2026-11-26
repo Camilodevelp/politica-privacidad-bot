@@ -1,1 +1,1 @@
-# politica-privacidad-bot
+Política de Privacidad - Bot de WhatsApp
